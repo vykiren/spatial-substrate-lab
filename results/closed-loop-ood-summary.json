@@ -1,0 +1,161 @@
+{
+  "complete": true,
+  "seeds": [
+    41,
+    43,
+    47,
+    53,
+    59
+  ],
+  "problems_per_seed": 40,
+  "protocol": "three-step closed loop over unseen 10-20 number-range problems",
+  "aggregate": {
+    "problems": 200,
+    "controllers": {
+      "target": {
+        "solve_rate": 0.22,
+        "solved": 44,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.3,
+          0.325,
+          0.1,
+          0.125,
+          0.25
+        ],
+        "all_seed_deltas_positive": false,
+        "helped_vs_target": 0,
+        "harmed_vs_target": 0,
+        "mcnemar_exact_p": 1.0,
+        "rescued_initial_target_errors": 0,
+        "mean_path_efficiency": 0.829017094017094
+      },
+      "current_vote": {
+        "solve_rate": 0.295,
+        "solved": 59,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.425,
+          0.3,
+          0.275,
+          0.15,
+          0.325
+        ],
+        "all_seed_deltas_positive": false,
+        "helped_vs_target": 36,
+        "harmed_vs_target": 21,
+        "mcnemar_exact_p": 0.0627366803558285,
+        "rescued_initial_target_errors": 11,
+        "mean_path_efficiency": 0.802143608025961
+      },
+      "terminal_only": {
+        "solve_rate": 0.565,
+        "solved": 113,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.55,
+          0.675,
+          0.625,
+          0.4,
+          0.575
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 69,
+        "harmed_vs_target": 0,
+        "mcnemar_exact_p": 3.3881317890172014e-21,
+        "rescued_initial_target_errors": 12,
+        "mean_path_efficiency": 0.9897283950617283
+      },
+      "successor_potential": {
+        "solve_rate": 0.71,
+        "solved": 142,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.7,
+          0.8,
+          0.725,
+          0.65,
+          0.675
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 107,
+        "harmed_vs_target": 9,
+        "mcnemar_exact_p": 2.000237426140383e-22,
+        "rescued_initial_target_errors": 37,
+        "mean_path_efficiency": 0.9690723256096818
+      },
+      "successor_solvability": {
+        "solve_rate": 0.735,
+        "solved": 147,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.725,
+          0.825,
+          0.775,
+          0.65,
+          0.7
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 110,
+        "harmed_vs_target": 7,
+        "mcnemar_exact_p": 6.367310544014082e-25,
+        "rescued_initial_target_errors": 40,
+        "mean_path_efficiency": 0.9593632112542012
+      },
+      "shuffled_successor": {
+        "solve_rate": 0.465,
+        "solved": 93,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.425,
+          0.475,
+          0.575,
+          0.4,
+          0.45
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 71,
+        "harmed_vs_target": 22,
+        "mcnemar_exact_p": 3.48247767160068e-07,
+        "rescued_initial_target_errors": 22,
+        "mean_path_efficiency": 0.9890132139812448
+      },
+      "successor_only": {
+        "solve_rate": 0.74,
+        "solved": 148,
+        "problems": 200,
+        "seed_solve_rates": [
+          0.75,
+          0.825,
+          0.75,
+          0.675,
+          0.7
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 112,
+        "harmed_vs_target": 8,
+        "mcnemar_exact_p": 1.359588135271585e-24,
+        "rescued_initial_target_errors": 42,
+        "mean_path_efficiency": 0.9610517877184543
+      },
+      "oracle": {
+        "solve_rate": 1.0,
+        "solved": 200,
+        "problems": 200,
+        "seed_solve_rates": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_seed_deltas_positive": true,
+        "helped_vs_target": 156,
+        "harmed_vs_target": 0,
+        "mcnemar_exact_p": 2.1895288505075267e-47,
+        "rescued_initial_target_errors": 78,
+        "mean_path_efficiency": 1.0
+      }
+    }
+  }
+}

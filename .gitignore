@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Experiment data, model artifacts, and caches
+.spatial-substrate/
+data/
+artifacts/
+captures/
+cache/
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.gguf
+
+# Internal/local-only context
+CONTEXT.md
+doc-review-artifacts/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,886 @@
+{
+  "complete": true,
+  "seeds": [
+    41,
+    43,
+    47,
+    53,
+    59
+  ],
+  "representations": {
+    "global": "26 bounded rank, ratio, and normalized-separation coordinates",
+    "affordance": "global coordinates plus 48 validator-free operation availability/result-to-target coordinates"
+  },
+  "in_distribution": {
+    "id_global_exact_static": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.5990783410138248,
+      "state_weighted_delta": 0.15668202764976957,
+      "problem_weighted_delta": 0.12866666666666665,
+      "problem_clustered_bootstrap_95_interval": [
+        0.09566666666666666,
+        0.16066666666666665
+      ],
+      "helped_states": 257,
+      "harmed_states": 87,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.5871559633027523,
+          "state_delta": 0.1834862385321101,
+          "problem_delta": 0.145
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.6179245283018868,
+          "state_delta": 0.15566037735849056,
+          "problem_delta": 0.1383333333333333
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.6035242290748899,
+          "state_delta": 0.15418502202643172,
+          "problem_delta": 0.11833333333333335
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.6157635467980296,
+          "state_delta": 0.1330049261083744,
+          "problem_delta": 0.09833333333333333
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.5733333333333334,
+          "state_delta": 0.15555555555555556,
+          "problem_delta": 0.1433333333333333
+        }
+      ]
+    },
+    "id_global_activation_static": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.5529953917050692,
+      "state_weighted_delta": 0.11059907834101383,
+      "problem_weighted_delta": 0.08633333333333333,
+      "problem_clustered_bootstrap_95_interval": [
+        0.05999999999999999,
+        0.11266666666666665
+      ],
+      "helped_states": 190,
+      "harmed_states": 70,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.536697247706422,
+          "state_delta": 0.13302752293577982,
+          "problem_delta": 0.1
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.5566037735849056,
+          "state_delta": 0.09433962264150944,
+          "problem_delta": 0.08666666666666668
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.5462555066079295,
+          "state_delta": 0.09691629955947137,
+          "problem_delta": 0.07833333333333332
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.6009852216748769,
+          "state_delta": 0.11822660098522167,
+          "problem_delta": 0.07166666666666666
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.5288888888888889,
+          "state_delta": 0.1111111111111111,
+          "problem_delta": 0.095
+        }
+      ]
+    },
+    "id_affordance_exact_static": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.5944700460829493,
+      "state_weighted_delta": 0.15207373271889402,
+      "problem_weighted_delta": 0.12033333333333333,
+      "problem_clustered_bootstrap_95_interval": [
+        0.092,
+        0.15033333333333332
+      ],
+      "helped_states": 249,
+      "harmed_states": 84,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.573394495412844,
+          "state_delta": 0.16972477064220184,
+          "problem_delta": 0.13
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.6037735849056604,
+          "state_delta": 0.14150943396226415,
+          "problem_delta": 0.09833333333333333
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.5638766519823789,
+          "state_delta": 0.1145374449339207,
+          "problem_delta": 0.09499999999999999
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.6305418719211823,
+          "state_delta": 0.1477832512315271,
+          "problem_delta": 0.12833333333333333
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.6044444444444445,
+          "state_delta": 0.18666666666666668,
+          "problem_delta": 0.15
+        }
+      ]
+    },
+    "id_affordance_exact_dynamic": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.6036866359447005,
+      "state_weighted_delta": 0.16129032258064516,
+      "problem_weighted_delta": 0.13066666666666665,
+      "problem_clustered_bootstrap_95_interval": [
+        0.101,
+        0.16066666666666662
+      ],
+      "helped_states": 251,
+      "harmed_states": 76,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.5642201834862385,
+          "state_delta": 0.16055045871559634,
+          "problem_delta": 0.12666666666666668
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.6226415094339622,
+          "state_delta": 0.16037735849056603,
+          "problem_delta": 0.11999999999999998
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.5550660792951542,
+          "state_delta": 0.10572687224669604,
+          "problem_delta": 0.08833333333333332
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.6551724137931034,
+          "state_delta": 0.1724137931034483,
+          "problem_delta": 0.14833333333333334
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.6266666666666667,
+          "state_delta": 0.2088888888888889,
+          "problem_delta": 0.17
+        }
+      ]
+    },
+    "id_affordance_activation_static": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.5511520737327189,
+      "state_weighted_delta": 0.10875576036866359,
+      "problem_weighted_delta": 0.08,
+      "problem_clustered_bootstrap_95_interval": [
+        0.052,
+        0.108
+      ],
+      "helped_states": 194,
+      "harmed_states": 76,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.5137614678899083,
+          "state_delta": 0.11009174311926606,
+          "problem_delta": 0.06999999999999999
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.5943396226415094,
+          "state_delta": 0.1320754716981132,
+          "problem_delta": 0.10333333333333332
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.5506607929515418,
+          "state_delta": 0.1013215859030837,
+          "problem_delta": 0.07666666666666665
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.5665024630541872,
+          "state_delta": 0.08374384236453201,
+          "problem_delta": 0.06833333333333333
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.5333333333333333,
+          "state_delta": 0.11555555555555555,
+          "problem_delta": 0.08166666666666667
+        }
+      ]
+    },
+    "id_affordance_activation_dynamic": {
+      "states": 1085,
+      "problems": 500,
+      "baseline_accuracy": 0.4423963133640553,
+      "guided_accuracy": 0.5539170506912442,
+      "state_weighted_delta": 0.11152073732718894,
+      "problem_weighted_delta": 0.08866666666666666,
+      "problem_clustered_bootstrap_95_interval": [
+        0.06266666666666666,
+        0.115
+      ],
+      "helped_states": 188,
+      "harmed_states": 67,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 218,
+          "problems": 100,
+          "baseline": 0.4036697247706422,
+          "guided": 0.5275229357798165,
+          "state_delta": 0.12385321100917432,
+          "problem_delta": 0.09666666666666668
+        },
+        {
+          "seed": 43,
+          "states": 212,
+          "problems": 100,
+          "baseline": 0.46226415094339623,
+          "guided": 0.5943396226415094,
+          "state_delta": 0.1320754716981132,
+          "problem_delta": 0.10999999999999999
+        },
+        {
+          "seed": 47,
+          "states": 227,
+          "problems": 100,
+          "baseline": 0.44933920704845814,
+          "guided": 0.5330396475770925,
+          "state_delta": 0.08370044052863436,
+          "problem_delta": 0.06499999999999999
+        },
+        {
+          "seed": 53,
+          "states": 203,
+          "problems": 100,
+          "baseline": 0.4827586206896552,
+          "guided": 0.6009852216748769,
+          "state_delta": 0.11822660098522167,
+          "problem_delta": 0.10833333333333334
+        },
+        {
+          "seed": 59,
+          "states": 225,
+          "problems": 100,
+          "baseline": 0.4177777777777778,
+          "guided": 0.52,
+          "state_delta": 0.10222222222222223,
+          "problem_delta": 0.06333333333333332
+        }
+      ]
+    }
+  },
+  "out_of_distribution": {
+    "ood_global_exact_gated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6749785038693035,
+      "state_weighted_delta": 0.0352536543422184,
+      "problem_weighted_delta": 0.032,
+      "problem_clustered_bootstrap_95_interval": [
+        0.005333333333333334,
+        0.058
+      ],
+      "helped_states": 128,
+      "harmed_states": 87,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.7112068965517241,
+          "state_delta": 0.03017241379310345,
+          "problem_delta": 0.030000000000000006
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.65625,
+          "state_delta": 0.044642857142857144,
+          "problem_delta": 0.05666666666666667
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.7050691244239631,
+          "state_delta": 0.027649769585253458,
+          "problem_delta": 0.010000000000000004
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.6303501945525292,
+          "state_delta": 0.023346303501945526,
+          "problem_delta": 0.019999999999999997
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6781115879828327,
+          "state_delta": 0.05150214592274678,
+          "problem_delta": 0.04333333333333334
+        }
+      ]
+    },
+    "ood_global_exact_ungated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.711092003439381,
+      "state_weighted_delta": 0.07136715391229578,
+      "problem_weighted_delta": 0.05499999999999999,
+      "problem_clustered_bootstrap_95_interval": [
+        0.021325000000000004,
+        0.089
+      ],
+      "helped_states": 202,
+      "harmed_states": 119,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.75,
+          "state_delta": 0.06896551724137931,
+          "problem_delta": 0.05
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6696428571428571,
+          "state_delta": 0.05803571428571429,
+          "problem_delta": 0.04666666666666667
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.6912442396313364,
+          "state_delta": 0.013824884792626729,
+          "problem_delta": -0.003333333333333327
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.7120622568093385,
+          "state_delta": 0.10505836575875487,
+          "problem_delta": 0.09999999999999998
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.7296137339055794,
+          "state_delta": 0.10300429184549356,
+          "problem_delta": 0.08166666666666667
+        }
+      ]
+    },
+    "ood_global_activation_gated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6448839208942391,
+      "state_weighted_delta": 0.005159071367153913,
+      "problem_weighted_delta": 0.004,
+      "problem_clustered_bootstrap_95_interval": [
+        -0.0013333333333333335,
+        0.009333333333333332
+      ],
+      "helped_states": 12,
+      "harmed_states": 6,
+      "all_seed_deltas_positive": false,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6767241379310345,
+          "state_delta": -0.004310344827586207,
+          "problem_delta": -0.003333333333333333
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.625,
+          "state_delta": 0.013392857142857142,
+          "problem_delta": 0.01
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.6866359447004609,
+          "state_delta": 0.009216589861751152,
+          "problem_delta": 0.006666666666666666
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.6147859922178989,
+          "state_delta": 0.007782101167315175,
+          "problem_delta": 0.006666666666666667
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6266094420600858,
+          "state_delta": 0.0,
+          "problem_delta": 0.0
+        }
+      ]
+    },
+    "ood_global_activation_ungated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6526225279449699,
+      "state_weighted_delta": 0.012897678417884782,
+      "problem_weighted_delta": -0.0063333333333333375,
+      "problem_clustered_bootstrap_95_interval": [
+        -0.03866666666666667,
+        0.026
+      ],
+      "helped_states": 143,
+      "harmed_states": 128,
+      "all_seed_deltas_positive": false,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6508620689655172,
+          "state_delta": -0.03017241379310345,
+          "problem_delta": -0.06833333333333333
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6383928571428571,
+          "state_delta": 0.026785714285714284,
+          "problem_delta": 0.0016666666666666614
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.6912442396313364,
+          "state_delta": 0.013824884792626729,
+          "problem_delta": -0.0016666666666666679
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.622568093385214,
+          "state_delta": 0.01556420233463035,
+          "problem_delta": 0.013333333333333326
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6652360515021459,
+          "state_delta": 0.03862660944206009,
+          "problem_delta": 0.023333333333333334
+        }
+      ]
+    },
+    "ood_affordance_exact_gated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6672398968185727,
+      "state_weighted_delta": 0.027515047291487533,
+      "problem_weighted_delta": 0.019,
+      "problem_clustered_bootstrap_95_interval": [
+        0.008,
+        0.029666666666666664
+      ],
+      "helped_states": 40,
+      "harmed_states": 8,
+      "all_seed_deltas_positive": true,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6939655172413793,
+          "state_delta": 0.01293103448275862,
+          "problem_delta": 0.005
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6651785714285714,
+          "state_delta": 0.05357142857142857,
+          "problem_delta": 0.04
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.7096774193548387,
+          "state_delta": 0.03225806451612903,
+          "problem_delta": 0.02333333333333333
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.6303501945525292,
+          "state_delta": 0.023346303501945526,
+          "problem_delta": 0.02
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6437768240343348,
+          "state_delta": 0.017167381974248927,
+          "problem_delta": 0.006666666666666666
+        }
+      ]
+    },
+    "ood_affordance_exact_ungated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6586414445399829,
+      "state_weighted_delta": 0.018916595012897677,
+      "problem_weighted_delta": -0.003666666666666668,
+      "problem_clustered_bootstrap_95_interval": [
+        -0.04,
+        0.033
+      ],
+      "helped_states": 178,
+      "harmed_states": 156,
+      "all_seed_deltas_positive": false,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6594827586206896,
+          "state_delta": -0.021551724137931036,
+          "problem_delta": -0.03833333333333332
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6160714285714286,
+          "state_delta": 0.004464285714285714,
+          "problem_delta": -0.04
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.5990783410138248,
+          "state_delta": -0.07834101382488479,
+          "problem_delta": -0.07333333333333333
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.7159533073929961,
+          "state_delta": 0.10894941634241245,
+          "problem_delta": 0.09499999999999999
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6909871244635193,
+          "state_delta": 0.06437768240343347,
+          "problem_delta": 0.03833333333333333
+        }
+      ]
+    },
+    "ood_affordance_activation_gated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.6448839208942391,
+      "state_weighted_delta": 0.005159071367153913,
+      "problem_weighted_delta": 0.003999999999999999,
+      "problem_clustered_bootstrap_95_interval": [
+        -0.002,
+        0.01
+      ],
+      "helped_states": 14,
+      "harmed_states": 8,
+      "all_seed_deltas_positive": false,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6853448275862069,
+          "state_delta": 0.004310344827586207,
+          "problem_delta": 0.003333333333333333
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6160714285714286,
+          "state_delta": 0.004464285714285714,
+          "problem_delta": 0.003333333333333333
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.6912442396313364,
+          "state_delta": 0.013824884792626729,
+          "problem_delta": 0.01
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.6108949416342413,
+          "state_delta": 0.0038910505836575876,
+          "problem_delta": 0.003333333333333333
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6266094420600858,
+          "state_delta": 0.0,
+          "problem_delta": -5.551115123125783e-19
+        }
+      ]
+    },
+    "ood_affordance_activation_ungated": {
+      "states": 1163,
+      "problems": 500,
+      "baseline_accuracy": 0.6397248495270851,
+      "guided_accuracy": 0.646603611349957,
+      "state_weighted_delta": 0.006878761822871883,
+      "problem_weighted_delta": -0.0023333333333333322,
+      "problem_clustered_bootstrap_95_interval": [
+        -0.033333333333333326,
+        0.02933333333333333
+      ],
+      "helped_states": 146,
+      "harmed_states": 138,
+      "all_seed_deltas_positive": false,
+      "per_seed": [
+        {
+          "seed": 41,
+          "states": 232,
+          "problems": 100,
+          "baseline": 0.6810344827586207,
+          "guided": 0.6637931034482759,
+          "state_delta": -0.017241379310344827,
+          "problem_delta": -0.01333333333333334
+        },
+        {
+          "seed": 43,
+          "states": 224,
+          "problems": 100,
+          "baseline": 0.6116071428571429,
+          "guided": 0.6339285714285714,
+          "state_delta": 0.022321428571428572,
+          "problem_delta": 0.0016666666666666642
+        },
+        {
+          "seed": 47,
+          "states": 217,
+          "problems": 100,
+          "baseline": 0.6774193548387096,
+          "guided": 0.663594470046083,
+          "state_delta": -0.013824884792626729,
+          "problem_delta": -0.05
+        },
+        {
+          "seed": 53,
+          "states": 257,
+          "problems": 100,
+          "baseline": 0.6070038910505836,
+          "guided": 0.6381322957198443,
+          "state_delta": 0.0311284046692607,
+          "problem_delta": 0.03833333333333334
+        },
+        {
+          "seed": 59,
+          "states": 233,
+          "problems": 100,
+          "baseline": 0.6266094420600858,
+          "guided": 0.6351931330472103,
+          "state_delta": 0.008583690987124463,
+          "problem_delta": 0.011666666666666667
+        }
+      ]
+    }
+  }
+}

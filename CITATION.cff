@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its experimental design, please cite it."
+title: "Spatial Substrate Lab: Normalized Relational Successor-State Planning"
+type: software
+version: 0.1.0
+date-released: 2026-07-12
+authors:
+  - family-names: "Everson"
+    given-names: "Benjamin"
+    orcid: "https://orcid.org/0009-0008-2980-2388"
+license: Apache-2.0
+repository-code: "https://github.com/vykiren/spatial-substrate-lab"
+url: "https://github.com/vykiren/spatial-substrate-lab"
+abstract: >-
+  An experimental Python laboratory for evaluating language-model actions as
+  movements to successor states in a normalized relational space, with
+  validator-grounded case memory and closed-loop controls.
+keywords:
+  - artificial intelligence
+  - language models
+  - planning
+  - successor states
+  - case-based reasoning

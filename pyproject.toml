@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatial-substrate-lab"
+version = "0.1.0"
+description = "An experimental laboratory for normalized relational successor-state planning with language models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "Benjamin Everson"}]
+keywords = ["ai", "reasoning", "planning", "language-models", "case-based-reasoning", "successor-states"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+ml = [
+  "accelerate>=1.5",
+  "safetensors>=0.5",
+  "torch>=2.5",
+  "transformers>=4.51",
+]
+dev = [
+  "build>=1.2",
+  "ruff>=0.9",
+]
+
+[project.scripts]
+spatial-lab = "spatial_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/vykiren/spatial-substrate-lab"
+Documentation = "https://github.com/vykiren/spatial-substrate-lab#readme"
+Issues = "https://github.com/vykiren/spatial-substrate-lab/issues"
+Source = "https://github.com/vykiren/spatial-substrate-lab"
+
+[tool.setuptools.packages.find]
+include = ["spatial_lab*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
